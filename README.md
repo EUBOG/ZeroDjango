@@ -1,0 +1,2 @@
+# ZeroDjango
+ZeroDjango - учебный проект.
